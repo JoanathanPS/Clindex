@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+import { GithubLink } from "@/components/github-icon";
 import { createClient } from "@/lib/supabase/client";
 
 export function Shell({ email, role }: { email: string; role?: string | null }) {
@@ -41,6 +42,7 @@ export function Shell({ email, role }: { email: string; role?: string | null }) 
             </Link>
           ) : null}
           <span className="hidden max-w-40 truncate text-ink/50 md:inline">{email}</span>
+          <GithubLink className="!p-1.5" />
           <button
             onClick={signOut}
             className="control-button border-2 bg-canvas px-3 py-1 text-xs hover:bg-[#e9e2d3]"

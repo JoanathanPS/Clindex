@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { PokedexDevice } from "@clindex/ui";
 import { PublicNav } from "@/components/public/public-nav";
+import { GithubIcon } from "@/components/github-icon";
 
 const medications = [
   ["Dolo 650", "₹2.28/tab", "rose"],
@@ -72,6 +73,20 @@ export default function HomePage() {
             <p className="mt-2 text-sm leading-6 text-ink/65">{d.body}</p>
           </Link>
         ))}
+      </section>
+      <section id="author" className="relative z-10 mx-auto max-w-3xl px-5 pb-16 sm:px-8">
+        <div className="app-surface p-6 sm:p-8">
+          <p className="console-label">The author&rsquo;s note</p>
+          <div className="mt-4 space-y-4 text-sm leading-7 text-ink/75 sm:text-base">
+            <p>I built ClinDex because checking a prescription meant juggling interaction tables, renal cutoffs and patient history across a handful of tabs &mdash; and the risky combinations were the easiest ones to miss. The data was never the hard part; putting it in front of you at the moment you prescribe was.</p>
+            <p>Every alert is meant to explain itself &mdash; which drugs, which patient factor, and what to consider instead &mdash; because a safety tool that can&rsquo;t show its reasoning isn&rsquo;t one you should trust. It&rsquo;s a research and educational capstone, built to support a clinician&rsquo;s judgment, never to replace it.</p>
+          </div>
+          <p className="mt-6 text-lg font-black">Joanathan</p>
+          <div className="mt-3 flex flex-wrap items-center gap-4">
+            <a href="https://joanathan.in/" target="_blank" rel="noopener noreferrer" className="text-sm font-bold underline decoration-2 underline-offset-4 hover:text-accent">Read my r&eacute;sum&eacute; &rarr;</a>
+            <a href="https://github.com/JoanathanPS/Clindex" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-bold hover:text-accent"><GithubIcon className="h-4 w-4" />Source on GitHub</a>
+          </div>
+        </div>
       </section>
       <footer className="relative z-10 border-t-2 border-ink bg-card px-4 py-4 text-center text-[10px] font-bold uppercase tracking-[.1em] text-ink/55">
         Information and decision support only — not a certified medical device and not medical advice.

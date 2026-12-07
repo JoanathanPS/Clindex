@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { GithubLink } from "@/components/github-icon";
 
 const LINKS = [
   { href: "/find", label: "Find" },
@@ -21,6 +22,7 @@ export function PublicNav() {
               {l.label}
             </Link>
           ))}
+          <GithubLink />
           <Link href="/login" className="device-button device-button-light hidden sm:inline-flex">
             Clinician
           </Link>
