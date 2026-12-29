@@ -1,4 +1,4 @@
-# Generates supabase/migrations/0002_seed_data.sql from data/*.csv.
+# Generates supabase/migrations_old/0002_seed_data.sql from data/*.csv.
 # Run from the repo root:
 #   powershell -File supabase\scripts\csv-to-seed.ps1
 #
@@ -7,7 +7,7 @@
 
 param(
     [string]$DataDir = "data",
-    [string]$OutFile = "supabase/migrations/0002_seed_data.sql"
+    [string]$OutFile = "supabase/migrations_old/0002_seed_data.sql"
 )
 
 function Esc([string]$v) {

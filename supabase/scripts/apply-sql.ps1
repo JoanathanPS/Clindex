@@ -3,7 +3,7 @@
 # but HTTPS (443) is available. Reads SUPABASE_ACCESS_TOKEN from .env.
 #
 # Usage:
-#   powershell -File supabase\scripts\apply-sql.ps1 supabase\migrations\0001_schema.sql
+#   powershell -File supabase\scripts\apply-sql.ps1 supabase\migrations\<file>.sql
 
 param(
     [Parameter(Mandatory = $true)][string]$SqlFile
